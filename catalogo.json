@@ -1,0 +1,115 @@
+{
+  "currency": "COP",
+  "products": [
+    {
+      "id": "rosa-clasico",
+      "name": "Ramo Clásico de Rosas",
+      "category": "Rosas",
+      "price": 120000,
+      "tag": "Más vendido",
+      "description": "Rosas rojas con follaje delicado y envoltura premium.",
+      "image": "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": "rosa-eterno",
+      "name": "Ramo Rosa Eterna",
+      "category": "Rosas",
+      "price": 135000,
+      "tag": "Favorito",
+      "description": "Tonos rosa y crema para regalar un recuerdo inolvidable.",
+      "image": "assets/ramo-rosa-premium.png"
+    },
+    {
+      "id": "mix-romance",
+      "name": "Mix Romance",
+      "category": "Ramos mixtos",
+      "price": 110000,
+      "tag": "Nuevo",
+      "description": "Combinación romántica de flores en tonos suaves.",
+      "image": "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": "girasoles",
+      "name": "Ramo Alegría",
+      "category": "Girasoles",
+      "price": 95000,
+      "tag": "",
+      "description": "Girasoles llenos de luz, energía y alegría.",
+      "image": "https://images.unsplash.com/photo-1597848212624-e6a9e4e5b4b4?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": "tulipanes",
+      "name": "Dulce Primavera",
+      "category": "Tulipanes",
+      "price": 125000,
+      "tag": "",
+      "description": "Tulipanes delicados con presentación elegante.",
+      "image": "https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": "caja-rosas",
+      "name": "Caja Amor",
+      "category": "Flores en caja",
+      "price": 150000,
+      "tag": "Edición especial",
+      "description": "Arreglo floral en caja decorativa, listo para sorprender.",
+      "image": "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": "arreglo-mixto",
+      "name": "Arreglo Especial",
+      "category": "Arreglos especiales",
+      "price": 165000,
+      "tag": "",
+      "description": "Diseño floral especial para celebraciones y fechas únicas.",
+      "image": "https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=900&q=85"
+    },
+    {
+      "id": "mini-detalle",
+      "name": "Mini Detalle",
+      "category": "Detalles especiales",
+      "price": 65000,
+      "tag": "Detalle",
+      "description": "Un pequeño gesto con una presentación encantadora.",
+      "image": "https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=900&q=85"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Rosas",
+      "emoji": "🌹",
+      "image": "assets/ramo-rosa-premium.png",
+      "desc": "Clásicas, románticas e inolvidables"
+    },
+    {
+      "name": "Ramos mixtos",
+      "emoji": "💐",
+      "image": "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=700&q=80",
+      "desc": "Mezclas llenas de color"
+    },
+    {
+      "name": "Girasoles",
+      "emoji": "🌻",
+      "image": "https://images.unsplash.com/photo-1597848212624-e6a9e4e5b4b4?auto=format&fit=crop&w=700&q=80",
+      "desc": "Luz para cualquier día"
+    },
+    {
+      "name": "Tulipanes",
+      "emoji": "🌷",
+      "image": "https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=700&q=80",
+      "desc": "Elegancia y delicadeza"
+    },
+    {
+      "name": "Flores en caja",
+      "emoji": "🎁",
+      "image": "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=80",
+      "desc": "Regalos listos para sorprender"
+    },
+    {
+      "name": "Arreglos especiales",
+      "emoji": "✨",
+      "image": "https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=700&q=80",
+      "desc": "Para momentos importantes"
+    }
+  ]
+}
