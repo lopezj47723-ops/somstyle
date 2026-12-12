@@ -1,4 +1,4 @@
-# SOMSTYLE — Tienda virtual premium (paquete inicial)
+# SOMSTYLE — Tienda virtual (paquete inicial)
 
 ## Qué contiene
 - `index.html`: tienda pública responsive.
