@@ -1,4 +1,4 @@
-# SOMSTYLE — Tienda virtual (paquete inicial)
+# SOMSTYLE — Tienda virtual premium (paquete inicial)
 
 ## Qué contiene
 - `index.html`: tienda pública responsive.
@@ -31,3 +31,11 @@ La forma recomendada es publicar el repositorio con GitHub Pages. También puede
 
 ## Alcance y seguridad
 Este ZIP es una base visual funcional para catálogo y solicitud de pedidos, no un sistema comercial de producción. El panel admin es una demostración sin autenticación. `database.sql` es un punto de partida: aún hace falta desarrollar un backend seguro, validaciones, roles, sesiones, integración de pagos, inventario real, notificaciones, protección de datos y despliegue con HTTPS. No guardes claves ni contraseñas en archivos públicos.
+
+
+## Fotografías y archivos
+Esta versión incluye seis fotografías florales nuevas, guardadas localmente en `assets/` para que el catálogo no dependa de enlaces de imágenes externos. El ZIP contiene exactamente 31 archivos al extraerse. Consulta `INSTRUCCIONES.txt` para publicarlo en GitHub Pages.
+
+
+## Fotografías y archivos
+Esta versión incluye seis fotografías florales nuevas, guardadas localmente en `assets/` para que el catálogo no dependa de enlaces de imágenes externos. El ZIP contiene exactamente 31 archivos al extraerse. Consulta `INSTRUCCIONES.txt` para publicarlo en GitHub Pages.

@@ -1,0 +1,21 @@
+SOMSTYLE — PAQUETE WEB PREMIUM
+
+CONTENIDO
+- Sitio web adaptable a celulares y computadoras.
+- Catálogo con 8 productos y precios en pesos colombianos (COP).
+- 6 categorías con fotografías locales.
+- Carrito, filtros, búsqueda y enlaces de contacto por WhatsApp.
+- Fotografías de referencia incluidas en assets; no dependen de servicios externos.
+
+PUBLICACIÓN EN GITHUB PAGES
+1. Extrae este ZIP.
+2. Abre tu repositorio somstyle en GitHub.
+3. Sube el CONTENIDO de esta carpeta (no la carpeta contenedora) a la rama main.
+4. En Settings > Pages, selecciona Deploy from a branch, rama main y carpeta /(root).
+5. Guarda y espera a que GitHub Pages publique el sitio.
+
+IMPORTANTE
+- Las fotos son referencias visuales; el producto final puede variar.
+- Configura el número de WhatsApp en app.js (const phone) antes de recibir pedidos.
+- Verifica precios, productos, cobertura y disponibilidad antes de publicar.
+- El panel admin-demo.html es demostrativo, no es un sistema administrativo seguro.
