@@ -1,4 +1,4 @@
-# SOMSTYLE — Tienda virtual (paquete inicial)
+# SOMSTYLE — Tienda virtual premium (paquete inicial)
 
 ## Qué contiene
 - `index.html`: tienda pública responsive.
@@ -6,7 +6,7 @@
 - `app.js`: buscador, filtros, carrito persistente en el navegador y pedido por WhatsApp.
 - `catalogo.json`: categorías, productos, descripciones y precios en pesos colombianos.
 - `assets/`: imagen generada de referencia incluida localmente.
-- `admin-demo.html`: maqueta de panel administrativo.
+- `admin-demo.html`: acceso directo al panel administrativo integrado en `index.html`.
 - `database.sql`: esquema inicial de 14 tablas MySQL y datos semilla.
 
 ## Ver la página
@@ -39,3 +39,16 @@ Esta versión incluye seis fotografías florales nuevas, guardadas localmente en
 
 ## Fotografías y archivos
 Esta versión incluye seis fotografías florales nuevas, guardadas localmente en `assets/` para que el catálogo no dependa de enlaces de imágenes externos. El ZIP contiene exactamente 31 archivos al extraerse. Consulta `INSTRUCCIONES.txt` para publicarlo en GitHub Pages.
+
+
+## Panel privado de la dueña (demostración funcional)
+- En la tienda, pulsa **Dueña / Inventario** en el menú.
+- Acceso inicial de demostración: usuario `Sara Valeria Avendaño Pinzón`, contraseña `Somstyle2026!`. Cambia estas credenciales en `app.js` antes de compartir una demo.
+- **Inventario:** agrega telas por color, papeles, cintas, accesorios y otros materiales; ajusta existencias y elimina materiales que no estén en recetas.
+- **Recetas:** configura cuántos metros, pliegos o accesorios consume cada modelo de ramo.
+- **Ventas y pedidos:** registra cliente, teléfono, producto, costo, anticipo, fecha de entrega y notas. Al guardar, valida existencias y descuenta una sola vez los materiales definidos en la receta.
+- Si falta un material, la venta no se registra; el producto aparece como **AGOTADO** en el catálogo local.
+- Los datos se guardan en el almacenamiento local del navegador de ese dispositivo.
+
+### MUY IMPORTANTE: antes de usar con clientes reales
+Este panel es una demostración local para probar el flujo, NO un sistema seguro de producción. La contraseña de demostración está en el JavaScript y el inventario de `localStorage` solo existe en ese navegador: no se sincroniza entre teléfonos ni con los visitantes del sitio. Para que la dueña tenga inicio de sesión privado real, que los clientes vean el stock actualizado desde cualquier dispositivo y que los datos estén protegidos, se necesita conectar un backend con base de datos y autenticación (por ejemplo, Supabase) y configurar permisos/roles. No introduzcas datos sensibles reales ni uses este acceso de demostración como protección de una tienda pública.

@@ -1,0 +1,15 @@
+{
+  "empresa": "SOMSTYLE",
+  "moneda": "COP",
+  "moneda_nombre": "Pesos colombianos",
+  "reglas_negocio": [
+    "Un ramo por pedido",
+    "Personalizados con mínimo 8 días de anticipación",
+    "Urgentes solo ramos previamente elaborados con decoración estándar y sin personalización",
+    "Pago confirmado antes de producción",
+    "Inventario descontado una sola vez al autorizar elaboración",
+    "Venta registrada al terminar el ramo",
+    "Máximo una venta por pedido"
+  ],
+  "nota": "Productos y precios son datos de demostración."
+}
