@@ -1,4 +1,4 @@
-# SOMSTYLE — Tienda virtual premium (paquete inicial)
+# SOMSTYLE — Tienda virtual de flores eternas 
 
 ## Qué contiene
 - `index.html`: tienda pública responsive.
