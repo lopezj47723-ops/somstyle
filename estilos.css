@@ -1,0 +1,16 @@
+body{font-family:system-ui,Arial,sans-serif;background:#fdf0f3;margin:0;color:#4a2b35}
+.caja{max-width:380px;margin:8vh auto;background:#fff;padding:32px;border-radius:16px;box-shadow:0 8px 30px rgba(180,80,110,.15)}
+.caja h1{margin:0 0 4px;font-size:26px;color:#b04a68}
+.caja p.sub{margin:0 0 20px;color:#8a6a75}
+label{display:block;margin:14px 0 6px;font-weight:600;font-size:14px}
+input{width:100%;box-sizing:border-box;padding:11px;border:1px solid #e3c4cd;border-radius:10px;font-size:15px}
+button{margin-top:20px;width:100%;padding:12px;border:0;border-radius:10px;background:#c95b7c;color:#fff;font-size:16px;cursor:pointer}
+button:hover{background:#b04a68}
+.error{background:#fde3e8;color:#9b2b46;padding:10px;border-radius:10px;margin-bottom:10px;font-size:14px}
+.ok{background:#e3f6e8;color:#25683a;padding:10px;border-radius:10px;margin-bottom:10px;font-size:14px}
+.panel{max-width:900px;margin:0 auto;padding:24px}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:20px 0}
+.tarjeta{background:#fff;border-radius:14px;padding:20px;box-shadow:0 4px 16px rgba(180,80,110,.1)}
+.tarjeta b{display:block;font-size:34px;color:#b04a68}
+.barra{display:flex;justify-content:space-between;align-items:center}
+.barra button{width:auto;margin:0;padding:8px 16px}
